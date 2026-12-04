@@ -1,0 +1,346 @@
+{
+  "lead": [
+    [
+      "UKRAINE  /  WAR",
+      [
+        "Russian strike on Kyiv",
+        "mall kills at least four"
+      ],
+      "The Oasis mall sits above a metro station.",
+      "A third day of attacks put civilians at risk.",
+      "Reuters + Kyiv Independent",
+      "CONFIRMED",
+      "kyiv",
+      [
+        30.52,
+        50.45
+      ],
+      [
+        "https://www.investing.com/news/world-news/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks-5063696",
+        "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+      ]
+    ],
+    [
+      "US–CHINA  /  TECHNOLOGY",
+      [
+        "Nvidia chief says chips",
+        "were smuggled to China"
+      ],
+      "Huang testified before the US Senate.",
+      "Restricted chips reached China despite US controls.",
+      "AP + Reuters",
+      "CONFIRMED",
+      "nvidia",
+      [
+        -77.04,
+        38.91
+      ],
+      [
+        "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+        "https://www.investing.com/news/world-news/takeaways-on-nvidia-ceo-jensen-huangs-grilling-by-us-senators-5065234"
+      ]
+    ],
+    [
+      "PACIFIC  /  CLIMATE",
+      [
+        "Record El Niño set to",
+        "last at least to March"
+      ],
+      "WMO expects the peak in Dec. or Jan.",
+      "49m more people could face acute food insecurity by end-2027.",
+      "WMO",
+      "OFFICIAL",
+      "enso",
+      [
+        -140,
+        0
+      ],
+      [
+        "https://public.wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+      ]
+    ]
+  ],
+  "scenes": [
+    [
+      "NEPAL",
+      [
+        "3,915 flood missing",
+        "declared dead"
+      ],
+      "Families can claim benefits.",
+      "AP + BBC",
+      "CONFIRMED",
+      "nepal",
+      [
+        85.32,
+        27.72
+      ],
+      [
+        "https://apnews.com/article/43b461cf02617078af31f7058a455a00",
+        "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o"
+      ]
+    ],
+    [
+      "INDIA",
+      [
+        "MPs back a larger",
+        "lower house"
+      ],
+      "Up to 850 seats after redistricting.",
+      "AP + BBC",
+      "CONFIRMED",
+      "india",
+      [
+        77.21,
+        28.61
+      ],
+      [
+        "https://apnews.com/article/8cc0a99f68b8a9b778668dc35bf1d019",
+        "https://www.bbc.co.uk/news/articles/c6d91e88kv40o"
+      ]
+    ],
+    [
+      "SPACE",
+      [
+        "Europa Clipper",
+        "flies past Earth"
+      ],
+      "Gravity assist on its way to Jupiter.",
+      "NASA",
+      "OFFICIAL",
+      "nasa",
+      [
+        4,
+        2
+      ],
+      [
+        "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+      ]
+    ],
+    [
+      "SOUTH AFRICA",
+      [
+        "MeerKAT+ reveals",
+        "the Africa Nebula"
+      ],
+      "First images from the expanded array.",
+      "SARAO",
+      "OFFICIAL",
+      "space",
+      [
+        21.43,
+        -30.7
+      ],
+      [
+        "https://www.sarao.ac.za/news/meerkat-extension-delivers-first-light-images-as-international-partnership-advances-south-africas-radio-astronomy-leadership/"
+      ]
+    ],
+    [
+      "INDONESIA",
+      [
+        "Papua violence kills",
+        "at least 38 this week"
+      ],
+      "Amnesty cites a government tally.",
+      "AP via Guardian",
+      "REPORTED",
+      "papua",
+      [
+        137.2,
+        -4
+      ],
+      [
+        "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+      ]
+    ],
+    [
+      "SAUDI ARABIA",
+      [
+        "Missile debris hits",
+        "Riyadh office tower"
+      ],
+      "Four people were wounded.",
+      "AP",
+      "REPORTED",
+      "riyadh",
+      [
+        46.68,
+        24.71
+      ],
+      [
+        "https://apnews.com/article/be41149543a64bbe6f48dde616505b0d"
+      ]
+    ],
+    [
+      "EUROPEAN UNION",
+      [
+        "EU tightens tourist",
+        "visas for Russians"
+      ],
+      "Fewer tourist visas will be issued.",
+      "EU Council",
+      "OFFICIAL",
+      "eu",
+      [
+        4.35,
+        50.85
+      ],
+      [
+        "https://www.consilium.europa.eu/en/meetings/jha/2026/12/03/"
+      ]
+    ],
+    [
+      "SOUTH KOREA",
+      [
+        "Court upholds former",
+        "first lady’s sentence"
+      ],
+      "Five years for accepting luxury gifts.",
+      "AP",
+      "REPORTED",
+      "korea",
+      [
+        126.98,
+        37.56
+      ],
+      [
+        "https://apnews.com/article/874fa43cb39ad60ebffcd7fc0a6b8951"
+      ]
+    ],
+    [
+      "JAPAN",
+      [
+        "Japan tracks Chinese",
+        "drone near Ishigaki"
+      ],
+      "It reached the Pacific via Taiwan’s east.",
+      "Japan Joint Staff",
+      "OFFICIAL",
+      "japan",
+      [
+        124.2,
+        24.33
+      ],
+      [
+        "https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf"
+      ]
+    ],
+    [
+      "EGYPT–SYRIA",
+      [
+        "Air Cairo resumes",
+        "Damascus flights"
+      ],
+      "Regular service links the two capitals.",
+      "SANA",
+      "REPORTED",
+      "flights",
+      [
+        36.5,
+        33.4
+      ],
+      [
+        "https://sana.sy/en/syria/2364150/"
+      ]
+    ]
+  ],
+  "briefs": [
+    [
+      "COLOMBIA",
+      "Government confirms grid attack in southwest",
+      "Presidencia",
+      "https://www.youtube.com/watch?v=0nAesUlHabk"
+    ],
+    [
+      "BURUNDI",
+      "1,725 flee DR Congo into Burundi, says IRC",
+      "IRC",
+      "https://www.rescue.org/press-release/burundi-sees-largest-influx-refugees-year-1725-people-mostly-children-flee-conflict"
+    ],
+    [
+      "US JOBS",
+      "New jobless claims fall to 181,000",
+      "US Labor Dept.",
+      "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
+    ],
+    [
+      "NORWAY",
+      "Peace Prize chair loses second-term nomination",
+      "AP",
+      "https://apnews.com/article/cdeb7ac7df2dd19981601fc9460407a8"
+    ],
+    [
+      "GAZA",
+      "Boy, 5, drowns as floods inundate tent camps",
+      "BBC",
+      "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero"
+    ],
+    [
+      "WALL STREET",
+      "S&P 500 gains 0.1% as Dow falls 0.2%",
+      "AP",
+      "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+    ],
+    [
+      "US ENERGY",
+      "Trump signs bill to speed up project permits",
+      "AP",
+      "https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc"
+    ],
+    [
+      "AUSTRALIA",
+      "Magnitude 5.3 quake hits off Queensland",
+      "Geoscience Australia",
+      "https://www.ga.gov.au/news/earthquake-information-for-media-outlets"
+    ],
+    [
+      "THAILAND",
+      "Pregnant woman killed in mall shooting",
+      "The Nation",
+      "https://www.nationthailand.com/news/general/40074236"
+    ],
+    [
+      "BANGLADESH",
+      "Gazipur garment factory blast burns nine",
+      "The Daily Star",
+      "https://www.thedailystar.net/news/accidents-and-fires/news/nine-workers-burnt-boiler-explosion-fire-gazipur-garment-factory-4339306"
+    ],
+    [
+      "SINGAPORE",
+      "Regulator follows up on two firms’ data breaches",
+      "MAS",
+      "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis"
+    ],
+    [
+      "MALAYSIA",
+      "Ex-PM Muhyiddin acquitted of sedition",
+      "Malay Mail",
+      "https://www.malaymail.com/news/malaysia/2026/12/03/court-acquits-muhyiddin-after-agc-drops-sedition-case-over-royal-appointment-remarks/245735"
+    ],
+    [
+      "VIETNAM",
+      "Government sets out nuclear power plan to 2035",
+      "VGP",
+      "https://en.baochinhphu.vn/govt-approves-masterplan-for-nuclear-power-infrastructure-development-through-2035-111261203085328201.htm"
+    ],
+    [
+      "INDONESIA",
+      "Prabowo touts newly found mineral reserves",
+      "ANTARA",
+      "https://en.antaranews.com/news/447115/prabowo-mineral-wealth-key-to-indonesias-investment-potential"
+    ],
+    [
+      "JAPAN–KOREA",
+      "Tokyo and Seoul plan January summit in Japan",
+      "AFP",
+      "https://www.koreatimes.co.kr/foreignaffairs/20261203/japan-to-host-south-korean-president-in-january-tokyo"
+    ],
+    [
+      "NORTH KOREA",
+      "Taekwon-Do joins UNESCO heritage list",
+      "UNESCO + Yonhap",
+      "https://ich.unesco.org/en/RL/taekwon-do-traditional-martial-art-in-the-democratic-people-s-republic-of-korea-02266",
+      "https://en.yna.co.kr/view/AEN20261203004200315"
+    ]
+  ]
+}
