@@ -56,8 +56,15 @@ def main():
     args = parser.parse_args()
 
     png = build_png()
+    # Contest limit: the finished PNG must fit in 1 MiB. Check the
+    # exact byte count before touching the output path, so an
+    # oversized build fails loudly and never leaves a file behind.
     if len(png) > MAX_BYTES:
-        raise ValueError("Image exceeds 1 MiB")
+        raise SystemExit(
+            "error: assembled PNG is %d bytes, which exceeds the "
+            "1 MiB limit (%d bytes); refusing to write %s"
+            % (len(png), MAX_BYTES, args.output)
+        )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_bytes(png)
 
